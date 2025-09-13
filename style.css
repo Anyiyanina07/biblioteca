@@ -1,0 +1,213 @@
+ body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f8ff;
+      color: #333;
+    }
+
+    /* Cabecera */
+    header {
+      background: linear-gradient(to right, #b4f5f8, #aad6f1);
+      color: white;
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 0;
+    }
+
+    /* Banner */
+    .banner {
+      background-image: url('https://img.freepik.com/premium-vector/people-reading-books-lovers-read-knowledge-education-stacks-giant-books-readers-cartoon-illustration_169479-323.jpg?w=2000');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+
+    }
+
+    .banner h2 {
+      font-size: 2.2em;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    .cta-section {
+      background-color: #eaf4f4;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .cta-section p {
+      font-size: 1.1em;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    .cta-button {
+      background-color: #fea154;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .cta-button:hover {
+      transform: scaley(-5px);
+    }
+    /* Tarjetas de beneficios */
+    .benefits {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      background-color: #f9f9f9;
+      padding: 40px 20px;
+    }
+
+.boton-magico:active {
+  transform: scale(0.95) rotate(-1deg);
+}
+
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      width: 300px;
+      margin: 10px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 50px;
+      margin-bottom: 15px;
+    }
+
+    .card button {
+      background-color: orange;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    /* Formulario */
+    .form-section {
+      background-color: #264653;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .form-section input, .form-section label {
+      display: block;
+      margin: 10px auto;
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .form-section input[type="checkbox"] {
+      width: auto;
+    }
+
+    .form-section button {
+      background-color: #e9c46a;
+      color: #264653;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    .form-section small {
+      display: block;
+      margin-top: 15px;
+      font-size: 0.8em;
+    }
+
+    /* Testimonios */
+    .testimonials {
+      background-color: #f0f0f0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .testimonial {
+      margin: 20px auto;
+      max-width: 600px;
+      font-style: italic;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1d3557;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer a {
+      color: #f4a261;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer .social-icons img {
+      width: 24px;
+      margin: 0 5px;
+    }
+    .libros-cayendo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.libro {
+  position: absolute;
+  width: 60px;
+  top: -100px;
+  left: calc(var(--i) * 20% + 10%);
+  animation: caer 8s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes caer {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(20deg);
+    opacity: 0;
+  }
+}
